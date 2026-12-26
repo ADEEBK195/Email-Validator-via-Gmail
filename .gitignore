@@ -1,0 +1,24 @@
+# Credentials & local configuration (NEVER commit real Gmail App Passwords)
+config.json
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Local portable Windows build artifacts & bundled runtime
+Email-Validator-App/
+Email-Validator-App.zip
+EmailValidator.exe
+runtime/
+
+# Generated validation output files
+validation_results.csv
+email_validation_results.csv
+status_column.txt
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

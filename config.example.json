@@ -1,0 +1,13 @@
+{
+  "user": "your-secondary-email@gmail.com",
+  "pass": "abcd efgh ijkl mnop",
+  "bounceWaitSeconds": 25,
+  "delayBetweenSendsMs": 3500,
+  "mode": "pipelined",
+  "smartCacheDuplicates": true,
+  "deleteBounces": true,
+  "senderName": "",
+  "subject": "Hi",
+  "body": "Hi,\n\nHope you're doing well!\n\nBest,",
+  "rotateTemplates": true
+}

@@ -1,0 +1,4 @@
+test.delivery.sample@gmail.com
+nonexistent.user.1928374@gmail.com
+test.delivery.sample@gmail.com
+invalid-domain-xyz-987123@fakefake123notarealdomain.com
